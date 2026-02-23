@@ -1,5 +1,5 @@
 import numpy as np
-
+## updated
 class KNNRegressor:
     """A simple k-Nearest Neighbors regressor for 1D features."""
     
